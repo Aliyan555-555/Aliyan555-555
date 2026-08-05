@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on  <br>Building scalable web applications and SaaS products.<br><br>👯 I’m looking to collaborate on  <br>Open-source projects and innovative web platforms.<br><br>🤝 I’m looking for help with  <br>System design, cloud infrastructure, and scaling applications.<br><br>🌱 I’m currently learning  <br>Advanced backend architecture and AI integrations.<br><br>💬 Ask me about  <br>React, Next.js, Node.js, real-time apps, and Stripe integrations.<br><br>⚡ Fun fact  <br>I enjoy turning complex ideas into simple, scalable products.
 
 
